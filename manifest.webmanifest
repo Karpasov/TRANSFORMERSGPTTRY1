@@ -1,0 +1,10 @@
+{
+  "name": "ארכיון טרנספורמרס אולטרה",
+  "short_name": "Transformers",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#05070d",
+  "theme_color": "#18a0fb",
+  "dir": "rtl",
+  "lang": "he"
+}
